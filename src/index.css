@@ -1,0 +1,23 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Nunito', sans-serif;
+  background: linear-gradient(135deg, #FDF6EC, #F5EDE0);
+  min-height: 100vh;
+  color: #5C3D2E;
+}
+
+#root {
+  width: 100%;
+}
+
+.chinese {
+  font-family: 'Noto Serif TC', serif;
+}
+
+.zhuyin {
+  font-family: 'Noto Sans TC', sans-serif;
+}
